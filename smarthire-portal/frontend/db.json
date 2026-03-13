@@ -1,0 +1,132 @@
+{
+  "jobs": [
+    {
+      "id": "1",
+      "title": "Frontend Developer",
+      "company": "TechFlow Solutions",
+      "location": "San Francisco, CA (Remote)",
+      "type": "Full-time",
+      "salary": "$80k - $120k",
+      "skills": [
+        "React",
+        "Tailwind CSS",
+        "JavaScript"
+      ],
+      "match": 92,
+      "description": "Looking for a passionate frontend developer to join our growing team."
+    },
+    {
+      "id": "2",
+      "title": "React Native Intern",
+      "company": "Appify Inc.",
+      "location": "New York, NY",
+      "type": "Internship",
+      "salary": "$30/hr",
+      "skills": [
+        "React Native",
+        "Redux",
+        "TypeScript"
+      ],
+      "match": 85,
+      "description": "Great opportunity for students to learn mobile development."
+    },
+    {
+      "id": "3",
+      "title": "UI/UX Designer",
+      "company": "Creative Studio",
+      "location": "Austin, TX",
+      "type": "Contract",
+      "salary": "$60/hr",
+      "skills": [
+        "Figma",
+        "Adobe XD",
+        "Prototyping"
+      ],
+      "match": 78,
+      "description": "Help us design the next generation of web applications."
+    },
+    {
+      "id": "4",
+      "title": "Software Engineer I",
+      "company": "Cloud Systems",
+      "location": "Seattle, WA",
+      "type": "Full-time",
+      "salary": "$110k - $140k",
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "AWS"
+      ],
+      "match": 65,
+      "description": "Backend focused role working on high-scale distributed systems."
+    },
+    {
+      "id": "1765692364902",
+      "title": "REACT DEVELOPER ",
+      "company": "TechFlow Solutions",
+      "location": "REMOTE",
+      "type": "Contract",
+      "salary": "$80k - $120k",
+      "skills": [
+        "REACTJS",
+        "TAILWIND",
+        "HTML",
+        "CSS",
+        "JS"
+      ],
+      "description": "Good in javascript and able to work with react efficiently  \n",
+      "match": 82
+    }
+  ],
+  "candidates": [
+    {
+      "id": "1",
+      "name": "Alex Johnson",
+      "skills": [
+        "React",
+        "Node.js"
+      ],
+      "match": 95,
+      "experience": "2 years"
+    },
+    {
+      "id": "2",
+      "name": "Sarah Smith",
+      "skills": [
+        "Python",
+        "Django"
+      ],
+      "match": 82,
+      "experience": "4 years"
+    },
+    {
+      "id": "3",
+      "name": "Mike Brown",
+      "skills": [
+        "Java",
+        "Spring"
+      ],
+      "match": 70,
+      "experience": "1 year"
+    }
+  ],
+  "users": [
+    {
+      "id": "u1",
+      "email": "seeker@example.com",
+      "password": "password123",
+      "name": "Alex Johnson",
+      "role": "seeker",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Alex"
+    },
+    {
+      "id": "u2",
+      "email": "recruiter@example.com",
+      "password": "password123",
+      "name": "Sarah Recruiter",
+      "role": "recruiter",
+      "company": "TechFlow Solutions",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah"
+    }
+  ]
+}
